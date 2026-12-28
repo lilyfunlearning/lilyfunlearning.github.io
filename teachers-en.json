@@ -9,7 +9,54 @@
   "location": "Vancouver",
   "format": "In-home in Vancouver or online",
   "rate": null,
-  "bg": "One student spot left for now. Mia A. is a French and English tutor in Vancouver and a UBC student completing a Bachelor of Arts in French Language, Culture and Literature and History. She shapes lessons around each student's style, pace and goals, and keeps parents updated on progress."
+  "bg": "Mia A. is a French and English tutor in Vancouver and a UBC student completing a Bachelor of Arts in French Language, Culture and Literature and History. She shapes lessons around each student's style, pace and goals, and keeps parents updated on progress."
+ },
+ {
+  "name": "Naima",
+  "subjects": [
+   "Science",
+   "French"
+  ],
+  "grades": "",
+  "location": "Vancouver",
+  "format": "",
+  "rate": null,
+  "bg": "Naima is a certified teacher with the Vancouver School Board, where she teaches in French immersion. With a background in both Science and French, she brings a professional schoolteacher's understanding of how students learn — and how to help them grow in two subjects at once."
+ },
+ {
+  "name": "Nicki",
+  "subjects": [
+   "English",
+   "Italian"
+  ],
+  "grades": "",
+  "location": "",
+  "format": "",
+  "rate": null,
+  "bg": "Nicki is a native English speaker born in Canada who has been teaching English for over 6 years, and she also teaches Italian. Language and the arts come together in her teaching: she loves reading, writing, singing, acting and dance, and brings that lively, creative spirit to her students."
+ },
+ {
+  "name": "Zineb F.",
+  "subjects": [
+   "French"
+  ],
+  "grades": "Age 4 to adults",
+  "location": "",
+  "format": "Online",
+  "rate": null,
+  "bg": "Zineb F. is a native French speaker with 14 years of French tutoring experience in Vancouver, working with students from age 4 to adults. Whether a child is building foundations, a French immersion student needs support, or a learner is preparing for IB French, DELF or TEF, she knows how to guide each age and goal."
+ },
+ {
+  "name": "Tony M.",
+  "subjects": [
+   "Physics",
+   "Math"
+  ],
+  "grades": "Grades 11–12, AP and IB",
+  "location": "Vancouver",
+  "format": "In person in Vancouver or online",
+  "rate": null,
+  "bg": "Tony holds a PhD in Physics from the University of British Columbia (UBC) and specializes in senior-level Physics and Mathematics. He tutors Grade 11 and 12 students, including those following AP and IB programs. With his advanced academic background and strong subject expertise, Tony helps students develop deeper conceptual understanding, strengthen problem-solving skills and approach challenging topics with confidence."
  },
  {
   "name": "James L.",
