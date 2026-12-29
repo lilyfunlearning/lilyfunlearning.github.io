@@ -59,6 +59,18 @@
   "bg": "Tony holds a PhD in Physics from the University of British Columbia (UBC) and specializes in senior-level Physics and Mathematics. He tutors Grade 11 and 12 students, including those following AP and IB programs. With his advanced academic background and strong subject expertise, Tony helps students develop deeper conceptual understanding, strengthen problem-solving skills and approach challenging topics with confidence."
  },
  {
+  "name": "Sandra",
+  "subjects": [
+   "French",
+   "IB French B"
+  ],
+  "grades": "",
+  "location": "",
+  "format": "Online",
+  "rate": null,
+  "bg": "A certified French teacher with over 20 years of teaching experience, specializing in IB French B. With extensive knowledge of the IB curriculum and assessment requirements, the teacher provides engaging, structured and personalized instruction to help students strengthen their French language skills and build confidence in all areas of communication."
+ },
+ {
   "name": "James L.",
   "subjects": [
    "English",
